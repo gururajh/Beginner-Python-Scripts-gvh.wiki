@@ -78,7 +78,7 @@ Include symbols? (yes/no): yes
 - 📁 Store passwords in a secure **password manager**  
 - ❗ The memory hint is useful for recall but **should not be shared publicly**  
 
-## Enhancements Over Original Version
+##   Enhancements in passwordGeneratorPro.py
 
 - **Save Passwords to a File:** Users can securely save generated passwords to a local file for future use.  
 - **Complexity Indicator:** Automatically evaluates and displays the strength of the generated password.  
