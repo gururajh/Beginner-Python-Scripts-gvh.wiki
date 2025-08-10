@@ -1,8 +1,4 @@
 Welcome to the Beginner-Python-Scripts-gvh wiki!
-Gotcha ✅ — you want the **Password Generator wiki** reformatted so it follows **proper GitHub Wiki Markdown standards** with correct headers, subheaders, and bullet points (🏷 headings `#`, `##`, `###` etc., and `-` for lists).
-
-Here’s your **clean, fully GitHub-ready wiki**:
-
 ***
 # 🔐 Password Generator
 
