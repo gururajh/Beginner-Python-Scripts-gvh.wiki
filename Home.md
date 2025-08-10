@@ -78,5 +78,10 @@ Include symbols? (yes/no): yes
 - 📁 Store passwords in a secure **password manager**  
 - ❗ The memory hint is useful for recall but **should not be shared publicly**  
 
+## Enhancements Over Original Version
 
-Do you want me to prepare that next?
+- **Save Passwords to a File:** Users can securely save generated passwords to a local file for future use.  
+- **Complexity Indicator:** Automatically evaluates and displays the strength of the generated password.  
+- **User Interface:** Features a simple, intuitive GUI built with Tkinter for easier interaction.  
+- **Mnemonic Memory Hint:** Provides a full mnemonic phrase to help remember the entire password securely.  
+- **Guaranteed Character Diversity:** Ensures at least one character from each selected type is included in the password.
